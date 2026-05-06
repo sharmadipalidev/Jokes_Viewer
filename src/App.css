@@ -1,0 +1,83 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family:
+    "Inter",
+    system-ui,
+    -apple-system,
+    sans-serif;
+}
+
+/* Background */
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f7f6fb;
+  padding: 24px;
+}
+
+/* Main card */
+div {
+  width: min(460px, 100%);
+  min-height: 320px;
+  padding: 32px 28px;
+  background: #ffffff;
+  border-radius: 20px;
+  border: 1px solid #eceaf6;
+  box-shadow: 0 14px 34px rgba(90, 75, 200, 0.1);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 20px;
+}
+
+/* Title */
+h1 {
+  font-size: clamp(24px, 3vw, 28px);
+  font-weight: 600;
+  color: #2b2b55;
+}
+
+/* Joke text */
+h2 {
+  width: 100%;
+  min-height: 110px;
+  font-size: clamp(17px, 2.2vw, 19px);
+  font-weight: 400;
+  color: #5a5a7a;
+  line-height: 1.6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 6px;
+  word-break: break-word;
+}
+
+/* Button */
+button {
+  padding: 12px 24px;
+  font-size: 15px;
+  border-radius: 10px;
+  border: none;
+  background: #6965db;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+  box-shadow: 0 6px 14px rgba(105, 101, 219, 0.25);
+  margin-top: auto;
+}
+
+button:hover {
+  background: #5b57d6;
+  transform: translateY(-1px);
+}
+
+button:active {
+  transform: translateY(0);
+}
